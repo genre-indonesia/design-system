@@ -1,0 +1,28 @@
+/* Sistem desain Genre Indonesia 1.0.0. Jangan disunting di sini: perubahan akan tertimpa saat sinkronisasi. */
+@font-face {
+  font-family: 'Inter GenRe';
+  src: url('./fonts/inter-latin.woff2') format('woff2');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+@theme static {
+  --color-genre-accent: #b80000;
+  --color-genre-accent-ink: #ffffff;
+  --color-genre-link: #b80000;
+  --color-genre-navy: #0c2237;
+  --color-genre-ink: #1d1d1f;
+  --color-genre-quiet: #636369;
+  --color-genre-paper: #ffffff;
+  --color-genre-soft: #f5f5f7;
+  --color-genre-rule: #d9d9de;
+  --color-genre-pale: #c9d5e3;
+  --color-genre-logo-navy: #0f2f4b;
+  --color-genre-logo-red: #e01825;
+  --color-genre-logo-cream: #fde5a9;
+  --color-genre-logo-teal: #79a3aa;
+  --radius-genre: 30px;
+  --ease-genre: cubic-bezier(.2, .8, .2, 1);
+  --ease-genre-spring: linear(0, .009, .035 2.1%, .141, .281 6.7%, .723 12.9%, .938 16.7%, 1.017, 1.077, 1.121, 1.149 24.3%, 1.159, 1.163, 1.161, 1.154 29.9%, 1.129 32.8%, 1.051 39.6%, 1.017 43.1%, .991, .977 51%, .974 53.8%, .975 57.1%, .997 69.8%, 1.003 76.9%, 1.004 83.8%, 1);
+  --font-genre: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter GenRe', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}

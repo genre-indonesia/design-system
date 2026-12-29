@@ -1,0 +1,23 @@
+{
+  "name": "@genre-indonesia/design-system",
+  "version": "1.0.0",
+  "description": "Panduan merek dan sistem desain web Genre Indonesia",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "bin": { "genre-desain": "bin/sinkron.mjs" },
+  "files": ["bin", "dist"],
+  "exports": {
+    ".": "./dist/genre.js",
+    "./genre.css": "./dist/genre.css",
+    "./token.css": "./dist/token.css",
+    "./tailwind.css": "./dist/tailwind.css",
+    "./dist/*": "./dist/*"
+  },
+  "scripts": {
+    "bangun": "node alat/bangun.mjs",
+    "uji": "node alat/bangun.mjs --cek && node --test uji/*.test.mjs",
+    "test": "npm run uji",
+    "cek-situs": "node alat/cek-situs.mjs"
+  }
+}

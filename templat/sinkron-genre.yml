@@ -1,0 +1,42 @@
+# Salin ke .github/workflows/sinkron-genre.yml di repositori situs provinsi.
+# Setiap Senin pagi alur ini mengambil versi terbaru sistem desain dan membuka pull request jika ada perubahan.
+# Aktifkan "Allow GitHub Actions to create and approve pull requests" di Settings, Actions, General.
+name: Sinkron sistem desain Genre
+
+on:
+  schedule:
+    - cron: '17 1 * * 1' # Senin 08.17 WIB
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+env:
+  FOLDER: public/genre
+
+jobs:
+  sinkron:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: npx --yes github:genre-indonesia/design-system "$FOLDER"
+      - name: Buka pull request jika ada perubahan
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add "$FOLDER"
+          if git diff --cached --quiet; then echo "Sudah versi terbaru."; exit 0; fi
+          VERSI=$(node -p "JSON.parse(require('fs').readFileSync(process.env.FOLDER + '/versi.json', 'utf8')).versi")
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -C sinkron-genre
+          git commit -m "Perbarui sistem desain Genre ke $VERSI"
+          git push --force origin sinkron-genre
+          if [ -z "$(gh pr list --head sinkron-genre --state open --json number --jq '.[].number')" ]; then
+            gh pr create --head sinkron-genre --title "Perbarui sistem desain Genre ke $VERSI" --body "Berkas di $FOLDER disamakan dengan genre-indonesia/design-system. Periksa tampilan beranda dan satu halaman artikel sebelum digabung."
+          fi

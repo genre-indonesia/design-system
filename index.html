@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Design System | Genre Indonesia</title>
+<meta name="description" content="Logo, warna, huruf, tombol, dan komponen web Genre Indonesia untuk situs Forum Genre di setiap provinsi.">
+<link rel="icon" href="dist/logo/ikon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="dist/logo/ikon-180.png">
+<link rel="stylesheet" href="dist/genre.css">
+<link rel="stylesheet" href="situs/panduan.css">
+</head>
+<body>
+<div class="lg" id="top" data-motion="full">
+<a href="#isi" class="skip-link">Lewati ke konten utama</a>
+
+<header class="lg-nav"><div class="lg-bar">
+  <i class="glass lg-bar-glass" aria-hidden="true"></i>
+  <a class="lg-brand" href="#top"><img src="dist/logo/genre-indonesia.webp" alt="" width="30" height="34"><span>Genre Indonesia</span></a>
+  <nav class="lg-links" aria-label="Bagian panduan"><i class="lg-pip" aria-hidden="true"></i>
+    <a href="#logo">Logo</a><a href="#warna">Warna</a><a href="#huruf">Huruf</a><a href="#komponen">Komponen</a><a href="#tulisan">Tulisan</a><a href="#pasang">Pasang</a>
+  </nav>
+</div></header>
+
+<main id="isi">
+<!-- isi:mulai -->
+<section class="lg-hero ds-stage"><div class="lg-stage">
+  <img src="dist/indonesia-titik.svg" alt="" width="927" height="347">
+  <h1>Design System</h1>
+  <p>Logo, warna, huruf, dan komponen yang dipakai genre.id. Situs Forum Genre di setiap provinsi memakai berkas yang sama, jadi pengunjung langsung mengenalinya.</p>
+  <div class="lg-actions"><a class="lg-button glass glass-tint" href="#pasang">Pasang di situs provinsi</a><a class="lg-button glass glass-clear" href="https://github.com/genre-indonesia/design-system">Buka di GitHub</a></div>
+</div></section>
+
+<section class="lg-section" id="logo"><div class="lg-wrap">
+  <div class="lg-head"><h2>Logo.</h2></div>
+  <p class="ds-lead">Lambang Genre Indonesia dipakai utuh, lengkap dengan pita nama di atas dan di bawahnya. Garis luarnya yang terang membuat lambang ini tetap terbaca di atas putih maupun biru tua.</p>
+  <div class="ds-grid">
+    <div><div class="ds-tile ds-tile-line"><img src="dist/logo/genre-indonesia.webp" alt="Lambang Genre Indonesia" width="224" height="220"></div><p class="ds-caption">Di atas putih</p></div>
+    <div><div class="ds-tile"><img src="dist/logo/genre-indonesia.webp" alt="" width="224" height="220"></div><p class="ds-caption">Di atas abu-abu lembut</p></div>
+    <div><div class="ds-tile ds-tile-dark"><img src="dist/logo/genre-indonesia.webp" alt="" width="224" height="220"></div><p class="ds-caption">Di atas biru tua</p></div>
+  </div>
+  <ul class="ds-rules">
+    <li>Sisakan ruang kosong di sekeliling logo, paling sedikit seperdelapan lebarnya.</li>
+    <li>Lebar terkecil di layar 30px, seperti di bilah navigasi. Pada ukuran itu nama Genre Indonesia harus ditulis di sebelahnya, karena tulisan di pita sudah tidak terbaca.</li>
+    <li>Jangan mengganti warna, memotong pita, memiringkan, menarik salah satu sisi, atau memberi bayangan pada logo.</li>
+    <li>Nama provinsi ditulis sebagai teks di sebelah logo. Jangan menambahkannya ke dalam lambang.</li>
+    <li>Di atas foto, letakkan logo pada bilah kaca atau bidang polos.</li>
+  </ul>
+</div></section>
+
+<section class="lg-section lg-soft" id="warna"><div class="lg-wrap">
+  <div class="lg-head"><h2>Warna.</h2></div>
+  <p class="ds-lead">Sebagian besar halaman berwarna putih dan abu-abu. Merah menandai satu tindakan utama di layar, sedangkan biru tua dipakai untuk pembuka, penghargaan, dan kartu penutup.</p>
+  <div class="ds-grid">
+    <div class="ds-swatch" style="--c:var(--accent)"><i></i><div><strong>Merah Genre</strong><br><code data-token="accent">--accent</code></div><p>Tombol utama, tautan, dan garis progres baca. Kontras dengan teks putih 6,9 banding 1.</p></div>
+    <div class="ds-swatch" style="--c:var(--navy)"><i></i><div><strong>Biru Tua Genre</strong><br><code data-token="navy">--navy</code></div><p>Panggung pembuka, bagian penghargaan, dan kartu penutup. Kontras dengan teks putih 16,2 banding 1.</p></div>
+    <div class="ds-swatch" style="--c:var(--ink)"><i></i><div><strong>Tinta</strong><br><code data-token="ink">--ink</code></div><p>Judul dan isi. Lebih lunak daripada hitam penuh.</p></div>
+    <div class="ds-swatch" style="--c:var(--quiet)"><i></i><div><strong>Abu-abu teks</strong><br><code data-token="quiet">--quiet</code></div><p>Tanggal, ringkasan, dan keterangan. Tetap terbaca di atas abu-abu lembut.</p></div>
+    <div class="ds-swatch" style="--c:var(--paper)"><i></i><div><strong>Putih</strong><br><code data-token="paper">--paper</code></div><p>Latar halaman.</p></div>
+    <div class="ds-swatch" style="--c:var(--soft)"><i></i><div><strong>Abu-abu lembut</strong><br><code data-token="soft">--soft</code></div><p>Latar bagian yang berselang-seling dengan putih, kartu, dan footer.</p></div>
+    <div class="ds-swatch" style="--c:var(--rule)"><i></i><div><strong>Garis</strong><br><code data-token="rule">--rule</code></div><p>Pemisah tipis. Terlalu pucat untuk teks.</p></div>
+    <div class="ds-swatch" style="--c:var(--pale)"><i></i><div><strong>Biru pucat</strong><br><code data-token="pale">--pale</code></div><p>Paragraf di atas biru tua.</p></div>
+  </div>
+  <h3 class="ds-sub">Warna di dalam logo</h3>
+  <p class="ds-lead">Keempat warna ini milik lambang. Tombol, teks, dan latar halaman memakai warna di atas.</p>
+  <div class="ds-grid ds-small" style="margin-top:24px">
+    <div class="ds-swatch" style="--c:var(--logo-navy)"><i></i><div><strong>Biru logo</strong><br><code data-token="logo-navy">--logo-navy</code></div></div>
+    <div class="ds-swatch" style="--c:var(--logo-red)"><i></i><div><strong>Merah logo</strong><br><code data-token="logo-red">--logo-red</code></div></div>
+    <div class="ds-swatch" style="--c:var(--logo-cream)"><i></i><div><strong>Krem logo</strong><br><code data-token="logo-cream">--logo-cream</code></div></div>
+    <div class="ds-swatch" style="--c:var(--logo-teal)"><i></i><div><strong>Biru kehijauan logo</strong><br><code data-token="logo-teal">--logo-teal</code></div></div>
+  </div>
+  <ul class="ds-rules">
+    <li>Jangan menulis teks merah di atas biru tua. Kontrasnya hanya 2,3 banding 1, jauh di bawah batas 4,5.</li>
+    <li>Cukup satu tombol merah dalam satu layar. Tindakan kedua memakai tombol kaca bening.</li>
+  </ul>
+</div></section>
+
+<section class="lg-section" id="huruf"><div class="lg-wrap">
+  <div class="lg-head"><h2>Huruf.</h2></div>
+  <p class="ds-lead">Di perangkat Apple halaman memakai San Francisco, di perangkat lain Inter. Kedua huruf ini mirip, dan hanya Inter yang perlu diunduh. Judul dibuat tebal dan rapat, jadi ukurannya sudah cukup untuk menunjukkan urutan baca.</p>
+  <dl class="ds-type">
+    <div><dt><strong>Judul halaman</strong>46 sampai 108px, tebal 700, jarak huruf -0,055em</dt><dd style="font-size:clamp(46px,8vw,108px);font-weight:700;letter-spacing:-.055em;line-height:.98">Tentang kita</dd></div>
+    <div><dt><strong>Judul bagian</strong>32 sampai 60px, tebal 650, jarak huruf -0,035em</dt><dd style="font-size:clamp(32px,4.7vw,60px);font-weight:650;letter-spacing:-.035em;line-height:1.06">Ruang untuk tumbuh bersama.</dd></div>
+    <div><dt><strong>Judul kartu</strong>20 sampai 24px, tebal 620</dt><dd style="font-size:clamp(20px,1.8vw,24px);font-weight:620;letter-spacing:-.028em;line-height:1.2">PIK-R di sekolah mendidik teman sebaya</dd></div>
+    <div><dt><strong>Isi artikel</strong>19px, jarak baris 1,62, lebar paling besar 700px</dt><dd style="font-size:19px;line-height:1.62;max-width:700px">Setiap remaja punya potensi. Yang dibutuhkan adalah ruang aman dan nyaman untuk belajar, berkembang, dan mencoba.</dd></div>
+    <div><dt><strong>Isi halaman</strong>17px, jarak baris 1,5</dt><dd>Kami menemani remaja Indonesia merencanakan masa depan melalui edukasi, pemberdayaan, dan pengembangan diri.</dd></div>
+    <div><dt><strong>Keterangan</strong>14px, warna abu-abu teks</dt><dd class="lg-meta"><span>Impact</span><time datetime="2026-12-26">26 Desember 2026</time></dd></div>
+  </dl>
+</div></section>
+
+<section class="lg-section lg-soft" id="tombol"><div class="lg-wrap">
+  <div class="lg-head"><h2>Tombol.</h2></div>
+  <p class="ds-lead">Bentuknya selalu lonjong penuh dengan tinggi 52px. Tombol membesar sedikit saat disorot, mengecil saat ditekan, lalu memantul kembali.</p>
+  <div class="ds-grid ds-grid-wide">
+    <div><div class="ds-panel" data-contoh>
+      <a class="lg-button glass glass-tint" href="#tombol">Kenali Genre</a>
+      <a class="lg-button glass" href="#tombol">Kenali kami</a>
+      <a class="lg-more" href="#tombol">Semua program</a>
+    </div><p class="ds-caption">Utama, biasa, dan tautan lanjutan di atas latar terang</p></div>
+    <div><div class="ds-panel ds-dark" data-contoh>
+      <a class="lg-button glass glass-tint" href="#tombol">Kenali Genre</a>
+      <a class="lg-button glass glass-clear" href="#tombol">Jelajahi program</a>
+    </div><p class="ds-caption">Utama dan kedua di atas foto atau biru tua</p></div>
+    <div><div class="ds-panel" data-contoh>
+      <button type="button" class="lg-round glass" aria-label="Sebelumnya"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+      <button type="button" class="lg-round glass" aria-label="Berikutnya"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+      <button type="button" class="lg-round glass" aria-label="Berikutnya, tidak tersedia" disabled><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+    </div><p class="ds-caption">Tombol bulat untuk berpindah halaman. Yang terakhir sedang nonaktif.</p></div>
+  </div>
+</div></section>
+
+<section class="lg-section" id="bentuk"><div class="lg-wrap">
+  <div class="lg-head"><h2>Bentuk dan kaca.</h2></div>
+  <p class="ds-lead">Sudut kartu mengikuti ukurannya. Permukaan kaca hanya untuk benda yang mengambang di atas isi, yaitu bilah navigasi, tombol, kotak pencarian, dan lembar teks di atas foto.</p>
+  <div class="ds-grid">
+    <div><div class="ds-radius" style="border-radius:calc(var(--round) + 10px)">40px</div><p class="ds-caption">Kartu penutup</p></div>
+    <div><div class="ds-radius" style="border-radius:var(--round)">30px</div><p class="ds-caption">Kartu bidang, kutipan, foto utama. Di ponsel menjadi 26px.</p></div>
+    <div><div class="ds-radius" style="border-radius:calc(var(--round) - 8px)">22px</div><p class="ds-caption">Foto cerita</p></div>
+    <div><div class="ds-radius" style="border-radius:14px">14px</div><p class="ds-caption">Kolom isian</p></div>
+  </div>
+  <ul class="ds-rules">
+    <li>Lebar isi paling besar 1200px, dengan sisa 20px di kiri dan kanan layar ponsel.</li>
+    <li>Jarak atas dan bawah setiap bagian 72 sampai 136px, mengikuti lebar layar.</li>
+    <li>Kartu isi tidak memakai garis tepi atau bayangan. Bayangan menandai benda yang mengambang.</li>
+    <li>Gerakan berhenti jika pengunjung meminta gerakan dikurangi di perangkatnya. Kaca menjadi padat jika transparansinya dikurangi.</li>
+  </ul>
+</div></section>
+
+<section class="lg-section lg-soft" id="komponen"><div class="lg-wrap">
+  <div class="lg-head"><h2>Komponen.</h2><a class="lg-more" href="https://github.com/genre-indonesia/design-system/blob/main/docs/komponen.md">Semua komponen dan kodenya</a></div>
+
+  <h3 class="ds-sub" style="margin-top:0">Navigasi</h3>
+  <p class="ds-lead">Bilah kaca di tengah atas untuk layar lebar. Di ponsel, menu pindah ke bilah tab di bawah supaya terjangkau ibu jari.</p>
+  <div class="ds-panel ds-dark" style="margin-top:20px"><div class="ds-bar" data-on="dark"><div class="lg-bar">
+    <i class="glass lg-bar-glass" aria-hidden="true"></i>
+    <span class="lg-brand"><img src="dist/logo/genre-indonesia.webp" alt="" width="30" height="34"><span>Forum Genre Jawa Barat</span></span>
+    <div class="lg-links"><i class="lg-pip" aria-hidden="true"></i><a href="#komponen" aria-current="page">Home</a><a href="#komponen">Tentang</a><a href="#komponen">Program</a></div>
+  </div></div></div>
+
+  <h3 class="ds-sub">Kartu cerita</h3>
+  <div class="lg-grid" data-contoh>
+    <article class="lg-story lg-story-card"><a href="#komponen"><span class="lg-photo"><span class="lg-photo-empty">Foto kegiatan, 3 banding 2</span></span><span class="lg-story-text"><span class="lg-meta"><span>Kegiatan</span><time datetime="2026-12-05">5 Desember 2026</time></span><h3>Judul artikel memakai huruf besar di awal kalimat</h3><span class="lg-summary">Ringkasan paling banyak tiga baris. Sisanya dipotong otomatis, jadi tinggi kartu tetap rapi.</span></span></a></article>
+    <article class="lg-story lg-story-card"><a href="#komponen"><span class="lg-photo"><span class="lg-photo-empty">Foto kegiatan, 3 banding 2</span></span><span class="lg-story-text"><span class="lg-meta"><span>Impact</span><time datetime="2026-11-22">22 November 2026</time></span><h3>Laporan kegiatan di daerah</h3><span class="lg-summary">Pakai foto kegiatan yang sebenarnya, dengan wajah peserta yang terlihat jelas dan sudah memberi izin.</span></span></a></article>
+    <article class="lg-story lg-story-card"><a href="#komponen"><span class="lg-photo"><span class="lg-photo-empty">Foto kegiatan, 3 banding 2</span></span><span class="lg-story-text"><span class="lg-meta"><span>Modul PDF</span></span><h3>Bahan belajar untuk PIK-R</h3><span class="lg-summary">Kategori ditulis lebih dulu, lalu tanggal.</span></span></a></article>
+  </div>
+
+  <h3 class="ds-sub">Kartu bidang dan kutipan</h3>
+  <div class="ds-grid ds-grid-wide" data-contoh>
+    <div class="lg-area" style="width:auto;height:400px"><div class="lg-area-text"><h3><a href="#komponen">Kesehatan</a></h3><p>Cegah stunting lewat #INIGENTING, jaga kesehatan mental lewat Olahrasa, dan kenali kesehatan reproduksi lewat modul Tentang Kita.</p></div></div>
+    <figure class="lg-quote" style="width:auto"><blockquote>Kutipan pendek dari peserta, pembina, atau mitra. Tulis persis seperti yang disampaikan orangnya.</blockquote><figcaption class="lg-by"><p><strong>Nama lengkap</strong><br>Jabatan atau asal PIK-R</p></figcaption></figure>
+  </div>
+
+  <h3 class="ds-sub">Angka</h3>
+  <div class="lg-figures" data-contoh><dl style="margin-top:0">
+    <div class="lg-figure"><dt>Forum Genre Provinsi</dt><dd class="gb-count">34</dd></div>
+    <div class="lg-figure"><dt>Forum Genre Kabupaten/Kota</dt><dd class="gb-count">382</dd></div>
+    <div class="lg-figure"><dt>Pusat Informasi Konseling Remaja (PIK-R)</dt><dd class="gb-count">33.321</dd></div>
+    <div class="lg-figure"><dt>Anggota Aktif</dt><dd class="gb-count">440.000+</dd></div>
+  </dl></div>
+  <p class="ds-caption">Angka nasional dari genre.id. Situs provinsi memakai angka provinsinya sendiri.</p>
+
+  <h3 class="ds-sub">Pencarian dan saringan</h3>
+  <div data-contoh>
+    <form class="lg-search glass" role="search" action="#komponen"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><label class="sr-only" for="cari">Cari artikel</label><input id="cari" type="search" placeholder="Cari artikel"><button type="submit" class="lg-button glass glass-tint">Cari</button></form>
+    <nav class="lg-chips ds-chips" aria-label="Contoh saringan kategori"><a href="#komponen" aria-current="page">Semua <span>24</span></a><a href="#komponen">Kegiatan <span>15</span></a><a href="#komponen">Opini <span>9</span></a></nav>
+  </div>
+
+  <h3 class="ds-sub">Formulir</h3>
+  <form class="lg-form ds-form" action="#komponen" data-contoh>
+    <label class="lg-field">Nama lengkap<input type="text" name="nama" autocomplete="name"></label>
+    <label class="lg-field">Email<input type="email" name="email" autocomplete="email" aria-invalid="true" aria-describedby="galat-email" value="nama@contoh"><span id="galat-email" role="alert">Alamat email belum lengkap. Contoh: nama@contoh.id</span></label>
+    <label class="lg-field">Pesan<textarea name="pesan" aria-describedby="bantu-pesan"></textarea><small id="bantu-pesan">Paling banyak 500 karakter.</small></label>
+    <button type="button" class="lg-button glass glass-tint">Kirim pesan</button>
+  </form>
+</div></section>
+
+<section class="lg-section" id="tulisan"><div class="lg-wrap">
+  <div class="lg-head"><h2>Cara menulis.</h2></div>
+  <p class="ds-lead">Genre Indonesia menemani remaja, jadi tulisannya pendek, langsung ke isi, dan tidak menggurui.</p>
+  <div class="ds-scroll"><table class="ds-table">
+    <thead><tr><th scope="col">Bagian</th><th scope="col">Pakai</th><th scope="col">Hindari</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Nama</th><td>Genre Indonesia, Forum Genre Jawa Barat</td><td>GENRE INDONESIA, genre indonesia</td></tr>
+      <tr><th scope="row">Judul</th><td>Belajar dulu, lalu melangkah.</td><td>BELAJAR DULU, LALU MELANGKAH!!!</td></tr>
+      <tr><th scope="row">Tombol</th><td>Kenali Genre, Jelajahi program</td><td>Klik di sini, Submit</td></tr>
+      <tr><th scope="row">Sapaan</th><td>kami untuk organisasi, kita untuk bersama remaja</td><td>para adik-adik sekalian</td></tr>
+      <tr><th scope="row">Angka</th><td>33.321 PIK-R, 440.000+ anggota</td><td>33,321 atau 440K</td></tr>
+      <tr><th scope="row">Tanggal</th><td>26 Desember 2026</td><td>26/12/26</td></tr>
+      <tr><th scope="row">Singkatan</th><td>Pusat Informasi Konseling Remaja (PIK-R) saat pertama muncul</td><td>PIK-R tanpa penjelasan di halaman depan</td></tr>
+    </tbody>
+  </table></div>
+</div></section>
+
+<section class="lg-section lg-soft" id="provinsi"><div class="lg-wrap">
+  <div class="lg-head"><h2>Yang sama dan yang boleh berbeda.</h2></div>
+  <div class="ds-scroll"><table class="ds-table">
+    <thead><tr><th scope="col">Sama di semua situs</th><th scope="col">Diisi oleh provinsi</th></tr></thead>
+    <tbody>
+      <tr><td>Logo Genre Indonesia di bilah navigasi</td><td>Nama forum di sebelah logo, misalnya Forum Genre Jawa Barat</td></tr>
+      <tr><td>Merah Genre, biru tua, putih, dan abu-abu</td><td>Foto kegiatan dari daerah sendiri</td></tr>
+      <tr><td>Huruf, ukuran judul, dan jarak antarbagian</td><td>Judul, isi, program, dan angka provinsi</td></tr>
+      <tr><td>Bentuk tombol, kartu, bilah navigasi, dan footer</td><td>Isi menu, kontak, alamat, dan media sosial</td></tr>
+      <tr><td>Gerakan dan aturan aksesibilitas</td><td>Bagian mana yang ditampilkan dan urutannya</td></tr>
+    </tbody>
+  </table></div>
+</div></section>
+
+<section class="lg-section" id="pasang"><div class="lg-wrap">
+  <div class="lg-head"><h2>Pasang di situs provinsi.</h2></div>
+  <ol class="ds-steps" style="list-style:none;margin:0;padding:0">
+    <li><h3>Salin berkasnya</h3><p>Jalankan perintah ini di folder proyek. Komputer Anda perlu Node.js 20 atau yang lebih baru dan Git.</p><pre class="ds-code"><code>npx github:genre-indonesia/design-system public/genre</code></pre></li>
+    <li><h3>Muat di halaman</h3><p>Seluruh isi halaman dibungkus elemen dengan kelas <code>lg</code>. Gaya di luar elemen itu tidak berubah.</p><pre class="ds-code"><code>&lt;link rel="stylesheet" href="/genre/genre.css"&gt;
+&lt;script type="module" src="/genre/genre-otomatis.js"&gt;&lt;/script&gt;
+
+&lt;div class="lg" data-motion="full"&gt;
+  ...
+&lt;/div&gt;</code></pre></li>
+    <li><h3>Beri tahu agen Anda</h3><p>Jika situs dikerjakan bersama Claude Code, Codex, Cursor, atau agen lain, tambahkan satu baris ke <code>AGENTS.md</code> di proyek provinsi. Berkas panduannya sudah ikut tersalin pada langkah pertama.</p><pre class="ds-code"><code>Baca public/genre/PANDUAN-AGEN.md sebelum mengubah tampilan.</code></pre></li>
+    <li><h3>Perbarui saat ada versi baru</h3><p>Jalankan lagi perintah pada langkah pertama. Tambahkan <code>--cek</code> jika hanya ingin tahu apakah situs provinsi masih sama dengan pusat.</p><pre class="ds-code"><code>npx github:genre-indonesia/design-system public/genre --cek</code></pre></li>
+  </ol>
+</div></section>
+
+<section class="lg-section lg-closing"><div class="lg-wrap"><div class="lg-cta">
+  <div class="lg-cta-text"><h2>Mulai dari contoh halaman.</h2><p>Di GitHub ada contoh beranda dan halaman baca untuk situs provinsi, lengkap dengan kode setiap komponen.</p><div class="lg-actions"><a class="lg-button glass glass-tint" href="https://github.com/genre-indonesia/design-system">Buka di GitHub</a></div></div>
+  <div class="lg-holo"><img src="dist/logo/genre-indonesia.webp" alt="" width="440" height="433"></div>
+</div></div></section>
+<!-- isi:selesai -->
+</main>
+
+<footer class="lg-foot"><div class="lg-wrap">
+  <p class="lg-foot-line">Saatnya yang muda yang berencana.</p>
+  <div class="lg-foot-columns">
+    <nav aria-label="Panduan"><h2>Panduan</h2><a href="#logo">Logo</a><a href="#warna">Warna</a><a href="#komponen">Komponen</a><a href="#pasang">Pasang</a></nav>
+    <nav aria-label="Situs"><h2>Situs</h2><a href="https://genre.id">genre.id</a><a href="https://genre.id/design-system">genre.id/design-system</a></nav>
+    <div><h2>Mari terhubung</h2><a href="mailto:kontak@genre.id">kontak@genre.id</a></div>
+  </div>
+  <p>© Perkumpulan Genre Indonesia Emas</p>
+</div></footer>
+</div>
+<script type="module" src="dist/genre-otomatis.js"></script>
+<script src="situs/panduan.js"></script>
+</body>
+</html>
