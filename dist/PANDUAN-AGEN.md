@@ -72,7 +72,7 @@ Jangan menulis teks merah di atas biru tua, karena kontrasnya hanya 2,3 banding 
 
 ## Cara menulis
 
-- Tulis Genre Indonesia dan Forum Genre [Provinsi]. Jangan memakai huruf besar semua.
+- Tulis Genre Indonesia dan Forum Genre [Provinsi]. Ejaan GenRe dan GENRE INDONESIA juga boleh, jadi jangan mengganti teks yang sudah memakainya.
 - Judul memakai huruf besar di awal kalimat saja. Judul bagian di beranda diakhiri titik, misalnya "Belajar dulu, lalu melangkah."
 - Label tombol diawali kata kerja, misalnya "Kenali Genre" atau "Jelajahi program". Jangan menulis "Klik di sini".
 - Pakai "kami" untuk organisasi dan "kita" jika remaja ikut di dalamnya.

@@ -1,17 +1,17 @@
 {
-  "versi": "1.0.0",
+  "versi": "1.0.1",
   "berkas": {
-    "PANDUAN-AGEN.md": "29251535d5e31a977b8201bbb04f54ca530cdbe07bc873198034bca961784607",
+    "PANDUAN-AGEN.md": "284e12889a7ffcfeb1791e2ccb83534461d4fdce36855d332fa4c240e22f5954",
     "fonts/LISENSI-INTER.txt": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57",
     "fonts/inter-latin.woff2": "6f22b605686276b7bb7f25d382dfb67277ed9904f0d780e22e78f4058a204093",
-    "genre-otomatis.js": "e371f5c2fd7a46477ed3de636fc4a118c9a6585513fca736945214cea5685555",
-    "genre.css": "8d6d6a7f243bab12f2d9c7d02b12d1b8147ecdb935c45f533d53190b22d63660",
-    "genre.js": "8cc20ec7a3f24dfd79edd812a926b992e9eb8a8f018b055436a749e806005323",
+    "genre-otomatis.js": "8c5814dc3aa50d31c37b4244665f54ead61797d196e55c9b32d29f84e2c2b631",
+    "genre.css": "a822bb8b776462290b1148d7bb8653199bd14d06f49566fd957025b9b94ba6ca",
+    "genre.js": "2b11b967b503f4fc70b4b4960762face63ceebf6bd99d5e68679bd943648d0ae",
     "logo/genre-indonesia.webp": "e9d49f90823c2ad37efc81bdd313caebfe364a6813aa488a3609d44487ce611c",
     "logo/ikon-180.png": "cdef5564cdacf900afcdd24e23cddb4f45976380d4b2a478323fd66580d7434c",
     "logo/ikon-192.png": "3d6451165cd32bd377b2e60f26b892914666760c0f9b8f8f8d2b89f40967cb6f",
     "logo/ikon-32.png": "89599ea50a4ccdff2085d747e8ed425c340ce5ddd52c6b7e6918b2bc714a2fbf",
-    "tailwind.css": "f9cd5b58fef7f40f765d5513e6375de6431ac1aa56df9f32d11c832a5d28aeb5",
-    "token.css": "28d30772fca79f12db7e66d9e864a164c92a25d060fab9269c0ad789a13296f0"
+    "tailwind.css": "ba40120837b8620be9934cb82aabbe5260ad5f2ea7fb50d590199fc544ee7c48",
+    "token.css": "3f310d0cb5609f9a4d0947adf995529f8669732f6eac36694015cda42bdf7071"
   }
 }

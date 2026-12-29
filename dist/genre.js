@@ -1,4 +1,4 @@
-/* Sistem desain Genre Indonesia 1.0.0. Jangan disunting di sini: perubahan akan tertimpa saat sinkronisasi. */
+/* Sistem desain Genre Indonesia 1.0.1. Jangan disunting di sini: perubahan akan tertimpa saat sinkronisasi. */
 /**
  * Gerak situs Genre Indonesia. Halaman tetap terbaca dan semua tautan tetap jalan tanpa berkas ini.
  * Dengan bundler: import { pasang } from './genre.js', panggil pasang(elemenLg), lalu panggil fungsi yang

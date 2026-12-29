@@ -4,7 +4,7 @@
 
 Tulis **Genre Indonesia** untuk organisasi nasional dan **Forum Genre [Provinsi]** untuk forum daerah, misalnya Forum Genre Jawa Barat. Nama lengkap badan hukumnya Perkumpulan Genre Indonesia Emas, dipakai pada hak cipta dan surat resmi.
 
-Genre adalah singkatan dari Generasi Berencana. Jelaskan kepanjangannya sekali di halaman Tentang. Ejaan GenRe masih ada di dokumen lama dan tidak perlu diganti di kutipan atau judul berita yang sudah terbit.
+Genre adalah singkatan dari Generasi Berencana. Jelaskan kepanjangannya sekali di halaman Tentang. Ejaan Genre dan GenRe sama-sama boleh dipakai, begitu juga GENRE INDONESIA dengan huruf besar semua.
 
 Slogannya: **Saatnya yang muda, yang berencana.** Slogan ini dipakai di pembuka beranda dan di footer.
 
