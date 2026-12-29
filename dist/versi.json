@@ -1,13 +1,12 @@
 {
   "versi": "1.0.0",
   "berkas": {
-    "PANDUAN-AGEN.md": "0a7684ae53b138229b3f78d51ed8595559e60b9d7e27523ee4170bddd93e0a2f",
+    "PANDUAN-AGEN.md": "29251535d5e31a977b8201bbb04f54ca530cdbe07bc873198034bca961784607",
     "fonts/LISENSI-INTER.txt": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57",
     "fonts/inter-latin.woff2": "6f22b605686276b7bb7f25d382dfb67277ed9904f0d780e22e78f4058a204093",
     "genre-otomatis.js": "e371f5c2fd7a46477ed3de636fc4a118c9a6585513fca736945214cea5685555",
     "genre.css": "8d6d6a7f243bab12f2d9c7d02b12d1b8147ecdb935c45f533d53190b22d63660",
     "genre.js": "8cc20ec7a3f24dfd79edd812a926b992e9eb8a8f018b055436a749e806005323",
-    "indonesia-titik.svg": "3cef403a961c3b5b520e67ea5486acc617bd23262bd75df5979aea606fc2c4bf",
     "logo/genre-indonesia.webp": "e9d49f90823c2ad37efc81bdd313caebfe364a6813aa488a3609d44487ce611c",
     "logo/ikon-180.png": "cdef5564cdacf900afcdd24e23cddb4f45976380d4b2a478323fd66580d7434c",
     "logo/ikon-192.png": "3d6451165cd32bd377b2e60f26b892914666760c0f9b8f8f8d2b89f40967cb6f",

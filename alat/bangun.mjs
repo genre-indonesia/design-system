@@ -43,7 +43,6 @@ const hasil = new Map([
   ['tailwind.css', `${kepala}${font}${temaTailwind}`],
   ['genre.js', kepala + teks('src/genre.js')],
   ['genre-otomatis.js', kepala + teks('src/genre-otomatis.js')],
-  ['indonesia-titik.svg', baca('src/indonesia-titik.svg')],
   ['PANDUAN-AGEN.md', teks('docs/panduan-agen.md')],
 ]);
 for (const folder of ['src/fonts', 'src/logo']) for (const path of daftar(join(akar, folder))) hasil.set(relative(join(akar, 'src'), path).replaceAll('\\', '/'), readFileSync(path));

@@ -145,6 +145,6 @@ Warna genre.id bisa diganti dari menu Tampilan di halaman admin. Setelah menggan
 
 Logo adalah identitas Genre Indonesia. Pakai hanya untuk kegiatan dan situs Forum Genre atau PIK-R, sesuai aturan di [docs/merek.md](docs/merek.md).
 
-Huruf Inter memakai lisensi SIL Open Font License 1.1, teksnya ada di [src/fonts/LISENSI-INTER.txt](src/fonts/LISENSI-INTER.txt). Peta titik di `indonesia-titik.svg` disusun dari batas provinsi karya Deny Herianto, Indonesia GeoJSON & TopoJSON Maps (38 Provinces), lisensi CC BY 4.0. Ikon pada contoh diambil dari [Lucide](https://lucide.dev), lisensi ISC.
+Huruf Inter memakai lisensi SIL Open Font License 1.1, teksnya ada di [src/fonts/LISENSI-INTER.txt](src/fonts/LISENSI-INTER.txt). Ikon pada contoh diambil dari [Lucide](https://lucide.dev), lisensi ISC.
 
 Pertanyaan bisa dikirim ke [kontak@genre.id](mailto:kontak@genre.id).

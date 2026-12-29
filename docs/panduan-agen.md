@@ -13,6 +13,7 @@ Berkas ini disalin dari repositori [genre-indonesia/design-system](https://githu
 7. Logo dipakai utuh dari `logo/genre-indonesia.webp`. Jangan digambar ulang, diwarnai, atau dipotong. Nama provinsi ditulis sebagai teks di sebelahnya.
 8. Jangan mengarang angka, kutipan, nama orang, atau program. Jika datanya belum ada, tulis `[ISI]` dan sebutkan di laporan akhir.
 9. Jangan memakai foto buatan AI untuk menggambarkan kegiatan atau peserta.
+10. Peta titik Indonesia adalah tampilan khusus Genre Satu Data (gendata.genre.id). Jangan memakainya di situs provinsi.
 
 Jika kebutuhan halaman tidak bisa dipenuhi komponen yang ada, susun dari kelas tata letak di bawah. Setelah itu sampaikan kepada pemilik situs bahwa komponen itu sebaiknya diusulkan ke repositori pusat.
 

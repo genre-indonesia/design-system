@@ -11,7 +11,11 @@ for (const contoh of document.querySelectorAll('[data-contoh]')) {
   const rincian = document.createElement('details');
   rincian.className = 'ds-source';
   rincian.innerHTML = '<summary>Lihat kode</summary><pre class="ds-code"><code></code></pre>';
-  rincian.querySelector('code').textContent = ratakan(contoh.innerHTML);
+  // Pembungkus komponen (lg-*) ikut ditampilkan; pembungkus milik halaman panduan (ds-*) tidak.
+  const salinan = contoh.cloneNode(true);
+  salinan.removeAttribute('data-contoh');
+  salinan.classList.remove('ds-form');
+  rincian.querySelector('code').textContent = ratakan(/^lg-/.test(salinan.className) ? `${' '.repeat(2)}${salinan.outerHTML}` : salinan.innerHTML);
   const keterangan = contoh.nextElementSibling;
   (keterangan?.matches('.ds-caption') ? keterangan : contoh).after(rincian);
 }

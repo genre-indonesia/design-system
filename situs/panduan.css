@@ -2,7 +2,7 @@
 .ds-stage { height: min(78svh, 720px); min-height: 520px; }
 .ds-stage .lg-stage { display: grid; place-content: center; justify-items: center; gap: 24px; padding: 110px 20px 56px; }
 .ds-stage .lg-stage::after { display: none; }
-.ds-stage .lg-stage > img { inset: 50% auto auto 50%; width: max(1180px, 94vw); max-width: none; height: auto; translate: -50% -50%; opacity: .24; }
+.ds-stage .lg-stage { background: radial-gradient(120% 140% at 50% 0%, color-mix(in srgb, var(--navy) 72%, #4f9be0), var(--navy) 62%); }
 .ds-stage :is(h1, p, .lg-actions) { position: relative; z-index: 1; }
 .ds-stage p { max-width: 34em; font-size: clamp(17px, 1.6vw, 21px); line-height: 1.45; text-wrap: balance; }
 .ds-stage .lg-actions { justify-content: center; }
