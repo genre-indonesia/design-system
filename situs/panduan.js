@@ -1,6 +1,10 @@
 // Menampilkan nilai warna yang berlaku dan kode setiap contoh.
 const lg = document.querySelector('.lg');
-for (const label of document.querySelectorAll('[data-token]')) label.textContent = `${getComputedStyle(lg).getPropertyValue(`--${label.dataset.token}`).trim()} · --${label.dataset.token}`;
+for (const label of document.querySelectorAll('[data-token]')) {
+  const nama = document.createElement('span');
+  nama.textContent = `--${label.dataset.token}`;
+  label.replaceChildren(`${getComputedStyle(lg).getPropertyValue(nama.textContent).trim()} `, nama);
+}
 
 const ratakan = (html) => {
   const baris = html.replace(/^\s*\n|\s+$/g, '').split('\n');
